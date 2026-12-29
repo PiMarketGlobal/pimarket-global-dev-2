@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PiMarket Global</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <h1>🛍️ PiMarket Global</h1>
+    <p>Buy, Sell & Discover with Pi</p>
+    <button id="login">Sign in with Pi</button>
+  </header>
+
+  <main>
+    <h2>Latest Listings</h2>
+    <div id="listings">Loading products...</div>
+    <h2>Sell an item</h2>
+    <input id="title" placeholder="Product name">
+    <input id="price" type="number" placeholder="Price in Pi">
+    <button id="sell">Publish item</button>
+  </main>
+
+  <script src="https://sdk.minepi.com/pi-sdk.js"></script>
+<script src="/app.js"></script>

@@ -4,8 +4,12 @@ compatibility_date = "2026-12-27"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "pimarket-global-db"
-database_id = "db6a530e-0595-4c72-ba1a-26f881d22d84"
+database_name = "pimarket-global-dev-db"
+database_id =  "9f46c6e7-bdf4-428b-88a5-1ce50eae797f"
+[[previews.d1_databases]]
+binding = "DB"
+database_id = "9f46c6e7-bdf4-428b-88a5-1ce50eae797f"
+
 [assets]
 directory = "./public"
 binding = "ASSETS"
